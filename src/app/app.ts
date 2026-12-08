@@ -1,15 +1,11 @@
-import { CommonModule } from '@angular/common';
-import { HttpClient } from '@angular/common/http';
-import { ChangeDetectorRef, Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { Footer } from "./footer/footer";
+import { Toasts } from './shared/toasts';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, CommonModule, Footer],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  imports: [RouterOutlet, Toasts],
+  template: `<router-outlet></router-outlet><app-toasts></app-toasts>`,
+  styles: [],
 })
-export class App {
- 
-}
+export class App {}
