@@ -1,0 +1,61 @@
+/* Add these styles to your existing eventbooking.css file */
+
+/* Verification code input styling */
+.verification-input {
+  border: 2px solid #dee2e6;
+  border-radius: 10px;
+  transition: all 0.3s;
+  text-align: center;
+  font-weight: bold;
+}
+
+.verification-input:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+  transform: scale(1.05);
+  outline: none;
+}
+
+/* Custom colors for payment methods */
+.text-purple {
+  color: #6f42c1 !important;
+}
+
+.bg-purple {
+  background-color: #6f42c1 !important;
+}
+
+/* Modal styling */
+.modal-content {
+  border-radius: 20px !important;
+}
+
+/* Progress bar styling */
+.progress {
+  border-radius: 10px;
+}
+
+/* Button hover effects */
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(25, 135, 84, 0.3);
+}
+
+/* Make payment button */
+.btn-success:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .verification-input {
+    width: 40px !important;
+    height: 55px !important;
+    font-size: 1.25rem !important;
+  }
+  
+  .modal-dialog {
+    margin: 1rem;
+  }
+}

@@ -1,0 +1,73 @@
+/* Page spacing */
+.container {
+  max-width: 1200px;
+}
+
+/* Card styling */
+.card {
+  border-radius: 12px;
+}
+
+.card-header {
+  border-radius: 12px 12px 0 0;
+}
+
+/* Form */
+.form-label {
+  font-weight: 600;
+}
+
+.form-control {
+  border-radius: 8px;
+}
+
+/* Table */
+.table th {
+  white-space: nowrap;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Badges */
+.badge {
+  font-size: 0.9rem;
+  padding: 6px 10px;
+}
+
+/* Mobile tweaks */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 1.4rem;
+  }
+}
+
+
+
+
+
+.input-group-text {
+  color: #495057;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus {
+  box-shadow: none;
+  border-color: rgba(13, 110, 253, 0.35);
+}
+
+.card {
+  background: #ffffff;
+}
+
+.bg-light {
+  background-color: #f8f9fa !important;
+}

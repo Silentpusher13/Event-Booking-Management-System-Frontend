@@ -1,0 +1,114 @@
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-9 col-lg-7 col-xl-6">
+
+      <div class="card border-0 shadow-lg rounded-5 overflow-hidden profile-card">
+
+        <!-- Top Header -->
+        <div class="profile-hero p-4 p-md-5 text-white">
+          <div class="d-flex align-items-center gap-3">
+            <div class="avatar-circle">
+              <i class="bi bi-person-fill fs-2"></i>
+            </div>
+
+            <div class="flex-grow-1">
+              <h3 class="fw-bold mb-1">My Profile</h3>
+              <div class="opacity-75 small">
+                Personal information & account details
+              </div>
+            </div>
+
+            <span class="badge bg-light text-dark text-capitalize px-3 py-2 rounded-pill">
+              {{ user.usertype || 'user' }}
+            </span>
+          </div>
+        </div>
+
+        <!-- Body -->
+        <div class="card-body p-4 p-md-5">
+
+          <div class="mb-4">
+            <h5 class="fw-bold mb-1">Account Information</h5>
+            <div class="text-muted small">These details are read-only.</div>
+          </div>
+
+          <div class="row g-3">
+
+            <!-- User ID -->
+            <div class="col-12">
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="bi bi-hash"></i>
+                </div>
+                <div class="flex-grow-1">
+                  <div class="label">User ID</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-lg rounded-4"
+                    [value]="user.id"
+                    readonly
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Full Name -->
+            <div class="col-12">
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="bi bi-person-badge"></i>
+                </div>
+                <div class="flex-grow-1">
+                  <div class="label">Full Name</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-lg rounded-4"
+                    [value]="user.fullName"
+                    readonly
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="col-12">
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="flex-grow-1">
+                  <div class="label">Email</div>
+                  <input
+                    type="email"
+                    class="form-control form-control-lg rounded-4"
+                    [value]="user.email"
+                    readonly
+                  />
+                </div>
+              </div>
+            </div>
+
+            
+
+          </div>
+
+          <hr class="my-4">
+
+          <!-- Actions -->
+          <div class="d-flex justify-content-end gap-2">
+            <button
+              type="button"
+              class="btn btn-outline-secondary px-4 rounded-pill"
+              (click)="goBack()"
+            >
+              <i class="bi bi-arrow-left me-2"></i>
+              Back
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

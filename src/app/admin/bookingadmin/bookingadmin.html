@@ -1,0 +1,126 @@
+<div class="container-fluid">
+
+  <h4 class="fw-bold mb-4">
+    Booking Events
+  </h4>
+
+  <div *ngIf="loading" class="text-center">
+    <div class="spinner-border text-primary"></div>
+  </div>
+
+  <div *ngIf="!loading && bookings.length === 0" class="alert alert-warning">
+    No bookings found.
+  </div>
+
+  <div class="table-responsive" *ngIf="!loading && bookings.length > 0">
+    <table class="table table-bordered table-hover align-middle">
+
+      <thead class="table-dark">
+        <tr>
+          <th>#</th>
+          <th>Event</th>
+          <th>User ID</th>
+          <th>Seats</th>
+          <th>Total Amount</th>
+          <th>Payment Method</th>
+          <th>Payment Amount</th>
+          <th>Due Amount</th>
+          <th>Due Panalty</th>
+          <th>Total Due</th>
+          <th>Booking Date</th>
+          <th class="text-center">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let booking of bookings; let i = index">
+          <td>{{ i + 1 }}</td>
+          <td>{{ booking.eventName }}</td>
+          <td>{{ booking.userId }}</td>
+          <td>{{ booking.numberOfSeats }}</td>
+          <td>৳{{ booking.totalAmount }}</td>
+          <td>{{ booking.paymentMethod }}</td>
+          <td>{{ booking.paymentAmount }}</td>
+          <td>{{ getDueAmount(booking.totalAmount ,booking.paymentAmount) }}</td>
+          <td>{{getDueAmount(booking.totalAmount, booking.paymentAmount) > 0 ? getDueAmount(booking.totalAmount, booking.paymentAmount) * 0.10 : 0 }} </td>
+          <td>{{getDueAmount(booking.totalAmount, booking.paymentAmount) + getDueAmount(booking.totalAmount, booking.paymentAmount) * 0.10  }} </td>
+          <td>{{ booking.bookingDate | date:'shortDate' }}</td>
+          <td class="text-center">
+            <!-- <button
+              class="btn btn-sm btn-warning me-2"
+              (click)="paymentBooking(booking)">
+              Payment
+            </button> -->
+
+            <button
+              class="btn btn-sm btn-danger"
+              (click)="deleteBooking(booking.id)">
+              Delete
+            </button>
+          </td>
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+
+</div>
+
+<!-- Payment Modal -->
+<!-- <div class="modal fade" id="paymentModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Payment</h5>
+        <button class="btn-close" (click)="closePaymentModal()"></button>
+      </div>
+
+      <div class="modal-body">
+        <div class="mb-2">
+          <label class="fw-bold">Amount</label>
+          <input
+            type="number"
+            class="form-control"
+            [(ngModel)]="paymentAmount">
+        </div>
+
+        <div>
+          <label class="fw-bold">Method</label>
+          <select
+            class="form-select"
+            [(ngModel)]="paymentMethod">
+            <option value="">Select</option>
+            <option value="bkash">bKash</option>
+            <option value="nagad">Nagad</option>
+            <option value="rocket">Rocket</option>
+            <option value="card">Card</option>
+             <option value="cash">Cash</option>
+          </select>
+        </div>
+      </div> -->
+
+        <!-- Payment number field -->
+<!-- <div class="mb-" *ngIf="paymentMethod && paymentMethod !== 'cash'">
+  <label class="fw-bold">
+    {{ paymentMethod === 'card' ? 'Card Number' : 'Payment Number' }}
+  </label>
+  <input
+    type="text"
+    class="form-control"
+    [(ngModel)]="paymentNumber"
+    placeholder="Enter number">
+</div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" (click)="closePaymentModal()">
+          Cancel
+        </button>
+        <button class="btn btn-success" (click)="processPayment()">
+          Pay
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div> -->

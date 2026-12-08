@@ -1,0 +1,64 @@
+/* Footer Styles */
+.footer {
+    background: linear-gradient(135deg, #1f1f1f, #3a3a3a);
+    color: #f5f5f5;
+    padding: 60px 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer h5 {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #ffd700; /* gold color for headings */
+}
+
+.footer p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+.footer ul li a {
+    color: #f5f5f5;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer ul li a:hover {
+    color: #ffd700;
+}
+
+.footer .social-icons a {
+    color: #f5f5f5;
+    font-size: 1.2rem;
+    margin-right: 15px;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.footer .social-icons a:hover {
+    color: #ffd700;
+    transform: translateY(-3px);
+}
+
+.footer hr {
+    border-color: #555;
+    margin: 30px 0;
+}
+
+.footer-copy {
+    font-size: 0.85rem;
+    color: #ccc;
+}
+
+/* Responsive spacing */
+@media (max-width: 768px) {
+    .footer {
+        text-align: center;
+    }
+    .footer .social-icons {
+        justify-content: center;
+    }
+}

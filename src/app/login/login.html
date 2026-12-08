@@ -1,0 +1,60 @@
+<div class="container min-vh-100 d-flex align-items-center justify-content-center">
+  <div class="col-md-5 col-lg-4">
+
+    <div class="card shadow-lg border-0 rounded-4">
+      <div class="card-body p-4 p-md-5">
+
+        <h3 class="text-center fw-bold mb-2">Welcome Back</h3>
+        <p class="text-center text-muted mb-4">
+          Please login to your account
+        </p>
+
+        <form (ngSubmit)="login()" #loginForm="ngForm">
+
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold">Email</label>
+            <input
+              type="email"
+              id="email"
+              class="form-control form-control-lg"
+              name="email"
+              [(ngModel)]="user.email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="mb-4">
+            <label for="password" class="form-label fw-semibold">Password</label>
+            <input
+              type="password"
+              id="password"
+              class="form-control form-control-lg"
+              name="password"
+              [(ngModel)]="user.password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-primary btn-lg w-100 rounded-3"
+          >
+            Login
+          </button>
+
+        </form>
+
+        <div class="text-center mt-4">
+          <span class="text-muted">Don’t have an account?</span>
+          <a routerLink="/registration" class="fw-semibold ms-1">
+            Register
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>

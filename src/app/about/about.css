@@ -1,0 +1,32 @@
+.about-hero {
+  background: linear-gradient(135deg, #0d6efd, #6f42c1);
+}
+
+.icon-wrap {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.feature-box i {
+  color: #0d6efd;
+}
+
+.step-box {
+  position: relative;
+}
+
+.step-number {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  margin-bottom: 10px;
+  background: rgba(13, 110, 253, 0.12);
+  color: #0d6efd;
+}
